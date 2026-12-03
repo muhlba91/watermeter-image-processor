@@ -12,7 +12,7 @@ require (
 	github.com/eclipse/paho.mqtt.golang v1.5.2
 	github.com/openai/openai-go/v3 v3.111.0
 	github.com/sirupsen/logrus v1.10.2
-	google.golang.org/genai v1.79.1
+	google.golang.org/genai v1.80.0
 )
 
 require (
