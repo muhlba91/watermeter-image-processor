@@ -10,8 +10,7 @@ require (
 	github.com/caarlos0/env/v11 v11.4.2
 	github.com/disintegration/imaging v1.6.2
 	github.com/eclipse/paho.mqtt.golang v1.5.2
-	github.com/openai/openai-go/v3 v3.111.0
-	github.com/openai/openai-go/v4 v4.1.0
+	github.com/openai/openai-go/v4 v4.2.0
 	github.com/sirupsen/logrus v1.10.2
 	google.golang.org/genai v1.80.0
 )
