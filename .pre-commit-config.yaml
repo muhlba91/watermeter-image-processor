@@ -47,9 +47,11 @@ repos:
         files: ^testing/ingest\.py$
       - id: ruff-format
         files: ^testing/ingest\.py$
-  - repo: https://github.com/DavidAnson/markdownlint-cli2
-    rev: v0.24.2
+  - repo: local
     hooks:
-      - id: markdownlint-cli2
-        language_version: "22.11.0"
+      - id: rumdl
+        name: rumdl
+        entry: mise exec -- rumdl check
+        language: system
+        types: [markdown]
         files: ^README\.md$
