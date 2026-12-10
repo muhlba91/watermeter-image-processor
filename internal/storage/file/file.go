@@ -16,7 +16,7 @@ import (
 const dirPermissions = 0o750
 
 // filePermissions is the permission mode used when writing image files.
-const filePermissions = 0o640
+const filePermissions = 0o600
 
 // Writer is a storage.Writer implementation that writes images to a local filesystem path.
 type Writer struct {
