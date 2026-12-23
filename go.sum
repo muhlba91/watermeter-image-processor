@@ -28,6 +28,8 @@ github.com/anthropics/anthropic-sdk-go/v2 v2.25.0 h1:IvCNQooA0NubP1g10iGC7kjnqUM
 github.com/anthropics/anthropic-sdk-go/v2 v2.25.0/go.mod h1:BNnpwTpGVAmxFvpLmI8K61rZqFbzhJIYzg19qiMIN7g=
 github.com/anthropics/anthropic-sdk-go/v2 v2.26.0 h1:XvK+TmgdJsGw726J4xh28e7bYps9eIqFoMrFeFf9jDk=
 github.com/anthropics/anthropic-sdk-go/v2 v2.26.0/go.mod h1:BNnpwTpGVAmxFvpLmI8K61rZqFbzhJIYzg19qiMIN7g=
+github.com/anthropics/anthropic-sdk-go/v2 v2.27.0 h1:rLufG84cyu/iwXsJgTQpaVil9bqGQLSLzMv9ipPKeUk=
+github.com/anthropics/anthropic-sdk-go/v2 v2.27.0/go.mod h1:BNnpwTpGVAmxFvpLmI8K61rZqFbzhJIYzg19qiMIN7g=
 github.com/aws/aws-sdk-go-v2 v1.49.0 h1:nfIScsXPSCz+vXIKz49IjNPHmC4oT72SLPVc8P0OBbU=
 github.com/aws/aws-sdk-go-v2 v1.49.0/go.mod h1:XwfdWCjuiyYPbYF4ObLoa5I25KjV0ry6d105smVjNKY=
 github.com/aws/aws-sdk-go-v2 v1.49.1 h1:JzGbKNAFBhJKsO0zT6XjHwOGtKpWU2WoQBA9frs/8Qg=

@@ -3,7 +3,7 @@ module github.com/muhlba91/watermeter-image-processor
 go 1.27.5
 
 require (
-	github.com/anthropics/anthropic-sdk-go/v2 v2.26.0
+	github.com/anthropics/anthropic-sdk-go/v2 v2.27.0
 	github.com/aws/aws-sdk-go-v2/config v1.34.3
 	github.com/aws/aws-sdk-go-v2/credentials v1.22.3
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.3
